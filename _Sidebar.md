@@ -1,4 +1,4 @@
-[Home Page[Home]]
+[[Home Page | Home]]
 * Георесурси
 * Управління
 * Адмін
